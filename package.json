@@ -1,22 +1,32 @@
 {
-  "name": "EShop",
-  "version": "0.0.1",
+  "name": "eshop",
+  "version": "1.0.0",
   "private": true,
+  "author": "Cyprien",
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start",
-    "test": "jest"
+    "start": "react-native start"
   },
   "dependencies": {
+    "@react-native-google-signin/google-signin": "^16.1.2",
+    "@react-native/new-app-screen": "0.85.0",
+    "@react-navigation/bottom-tabs": "^7.15.9",
+    "@react-navigation/native": "^7.2.2",
+    "@react-navigation/stack": "^7.8.9",
+    "@reduxjs/toolkit": "^2.11.2",
     "react": "19.2.3",
     "react-native": "0.85.0",
-    "@react-native/new-app-screen": "0.85.0",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-gesture-handler": "^2.31.0",
+    "react-native-image-picker": "^8.2.1",
+    "react-native-safe-area-context": "^5.7.0",
+    "react-native-screens": "^4.24.0",
+    "react-native-vector-icons": "^10.3.0",
+    "react-redux": "^9.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.0",
     "@babel/preset-env": "^7.25.3",
     "@babel/runtime": "^7.25.0",
     "@react-native-community/cli": "20.1.0",
